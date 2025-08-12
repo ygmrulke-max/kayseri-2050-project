@@ -1,0 +1,604 @@
+/* Genel yazı tipi ve arka plan */
+body {
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  background: #f4f6fb;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 14px rgba(170, 3, 3, 0.12);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-radius: 0 0 28px 28px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 2.4rem;
+  color: #b50909;
+  letter-spacing: 3px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  text-transform: uppercase;
+}
+
+.menu {
+  display: flex;
+  gap: 32px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.15rem;
+  font-weight: 500;
+  padding-bottom: 2px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+}
+
+.menu a.active,
+.menu a:hover {
+  color: #aa0303;
+  border-bottom: 2px solid #aa0303;
+}
+
+/* Hero Bölümü */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: 64px 16px 56px 16px;
+  text-align: center;
+  background: 
+    linear-gradient(rgba(170,3,3,0.45), rgba(0,0,0,0.18)),
+    url('trafik.jpg') center/cover no-repeat;
+  color: #fff;
+  border-radius: 0 0 32px 32px;
+  box-shadow: 0 4px 24px rgba(170,3,3,0.08);
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+
+.hero button {
+  padding: 14px 36px;
+  font-size: 1.15rem;
+  background: linear-gradient(45deg, #aa0303, #d7263d);
+  box-shadow: 0 4px 15px rgba(215, 38, 61, 0.4);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.4s ease;
+}
+
+.hero button:hover {
+  background: linear-gradient(45deg, #d7263d, #aa0303);
+  box-shadow: 0 6px 20px rgba(170, 3, 3, 0.7);
+  color: white;
+}
+
+/* Özellikler Bölümü */
+.features {
+  padding: 56px 0 40px 0;
+  background: #fff;
+  border-radius: 24px;
+  margin: 48px auto 0 auto;
+  max-width: 1100px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+}
+
+.features h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #aa0303;
+  margin-bottom: 12px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+}
+
+.features p {
+  text-align: center;
+  font-size: 1.15rem;
+  color: #333;
+  margin-bottom: 36px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.feature-col {
+  background: #f4f6fb;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+  padding: 32px 26px;
+  text-align: center;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.feature-col:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(170,3,3,0.13);
+}
+
+.feature-col img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.08);
+  background: #eee;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.feature-col h3 {
+  margin-top: 8px;
+  font-size: 1.15rem;
+  color: #aa0303;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 600;
+}
+
+.feature-col p {
+  font-size: 1rem;
+  color: #333;
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+/* Hakkımızda Bölümü */
+.about-us {
+  padding: 64px 0 56px 0;
+  background: #fff;
+  border-radius: 24px;
+  margin: 48px auto 0 auto;
+  max-width: 1100px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.circular-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.10);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circular-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-text h2 {
+  font-size: 2.1rem;
+  margin-bottom: 18px;
+  color: #aa0303;
+  font-weight: 700;
+}
+
+.about-text p {
+  font-size: 1.15rem;
+  color: #333;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+/* Dönüşümlü içerik blokları */
+.content-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 48px auto;
+  padding: 32px 16px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+}
+
+.content-block .content-image {
+  flex: 1 1 320px;
+  display: flex;
+  justify-content: center;
+}
+
+.content-block .content-image img {
+  width: 100%;
+  max-width: 340px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.08);
+}
+
+.content-block .content-text {
+  flex: 1 1 320px;
+}
+
+.content-block .content-text h2 {
+  font-size: 1.7rem;
+  color: #aa0303;
+  margin-bottom: 14px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+}
+
+.content-block .content-text p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.content-block.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Takım Bölümü */
+.team-section {
+  padding: 56px 0 48px 0;
+  background: #fff;
+  border-radius: 18px;
+  margin: 48px auto 0 auto;
+  max-width: 1100px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+}
+
+.team-section h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #aa0303;
+  margin-bottom: 8px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.team-section h3 {
+  text-align: center;
+  font-size: 1.15rem;
+  color: #444;
+  margin-bottom: 36px;
+  font-weight: 400;
+}
+
+.profile-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 32px;
+  padding: 0 16px;
+}
+
+.profile {
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f4f6fb;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(170,3,3,0.06);
+  padding: 24px 12px 18px 12px;
+  transition: transform 0.18s, box-shadow 0.18s;
+  cursor: default;
+}
+
+.profile:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 8px 32px rgba(170,3,3,0.13);
+}
+
+.profile img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.10);
+  border: 3px solid #fff;
+  background: #eee;
+  display: block;
+}
+
+.profile-name {
+  margin-top: 14px;
+  font-size: 1.08rem;
+  color: #aa0303;
+  font-weight: 600;
+  text-align: center;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* Fiyatlandırma Bölümü */
+.pricing-section {
+  padding: 56px 0 48px 0;
+  background: linear-gradient(120deg, #aa0303 60%, #d7263d 100%);
+  border-radius: 24px;
+  margin: 48px auto 0 auto;
+  max-width: 1100px;
+  box-shadow: 0 4px 32px rgba(170,3,3,0.13);
+  color: #fff;
+}
+
+.pricing-section h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.pricing-section p {
+  text-align: center;
+  font-size: 1.15rem;
+  margin-bottom: 36px;
+  font-weight: 500;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  color: #cb8686;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  padding: 0 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(170,3,3,0.13);
+  padding: 36px 28px;
+  width: 300px;
+  max-width: 90vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.18s, box-shadow 0.18s;
+  border: 2px solid #aa0303;
+  position: relative;
+  color: #222;
+  cursor: default;
+}
+
+.card::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 18px; left: 18px; right: 18px; bottom: 18px;
+  border-radius: 14px;
+  pointer-events: none;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+  z-index: 0;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 8px 32px rgba(170,3,3,0.18);
+  border-color: #d7263d;
+}
+
+.card h2 {
+  color: #aa0303;
+  font-size: 1.35rem;
+  margin-bottom: 18px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.card ul {
+  list-style: disc inside;
+  padding: 0;
+  margin: 0;
+  z-index: 1;
+}
+
+.card li {
+  font-size: 1rem;
+  color: #222;
+  margin-bottom: 10px;
+  z-index: 1;
+}
+
+/* SSS Bölümü */
+.faq-section {
+  background: #fff;
+  border-radius: 18px;
+  margin: 48px auto 0 auto;
+  max-width: 900px;
+  padding: 48px 24px 40px 24px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+}
+
+.faq-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #aa0303;
+  margin-bottom: 8px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+}
+
+.faq-section h3 {
+  text-align: center;
+  font-size: 1.15rem;
+  color: #444;
+  margin-bottom: 36px;
+  font-weight: 400;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.faq-item {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 24px 20px;
+  border-left: 4px solid #aa0303;
+  box-shadow: 0 1px 6px rgba(170,3,3,0.04);
+}
+
+.faq-item h3 {
+  font-size: 1.13rem;
+  color: #aa0303;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+}
+
+.faq-item p {
+  font-size: 1.05rem;
+  color: #333;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* İletişim Bölümü */
+.contact-section {
+  background: #fff;
+  border-radius: 18px;
+  margin: 48px auto 0 auto;
+  max-width: 900px;
+  padding: 48px 24px 40px 24px;
+  box-shadow: 0 2px 12px rgba(170,3,3,0.07);
+}
+
+.contact-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1 1 260px;
+}
+
+.contact-info h3 {
+  font-size: 1.4rem;
+  color: #aa0303;
+  margin-bottom: 16px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+}
+
+.contact-info p {
+  font-size: 1.08rem;
+  color: #333;
+  line-height: 1.7;
+}
+
+.contact-info a {
+  color: #aa0303;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  background: #aa0303;
+  color: #fff;
+  padding: 32px 0 0 0;
+  margin-top: 48px;
+  border-radius: 18px 18px 0 0;
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-bottom: 12px;
+}
+
+.footer-content ul {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-content a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.08rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.footer-content a:hover {
+  color: #ffe066;
+  text-decoration: underline;
+}
+
+.copyright {
+  text-align: center;
+  padding: 18px 0 10px 0;
+  font-size: 1rem;
+  color: #ffe066;
+  letter-spacing: 1px;
+}
+
+/* Responsive Tasarım */
+@media (max-width: 1100px) {
+  .features, .about-us, .team-section, .pricing-section {
+    max-width: 98vw;
+  }}
+   
